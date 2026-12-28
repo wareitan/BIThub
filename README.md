@@ -1,6 +1,10 @@
-# Gr2610 - IT1901 prosjekt
+# BIThub
 
-[open in Eclipse Che](https://che.iaas.ntnu.no/#https://git.ntnu.no/IT1901-2026-groups/gr2610?new)
+![Startsiden i BIThub](docs/release3/bilder_release3/Home.png)
+
+> Kopi av et gruppeprosjekt i IT1901 ved NTNU, høsten 2026. Koden er skrevet av gruppa i fellesskap, og hele commit-historikken er med.
+
+**Hva jeg bidro med:** Jeg jobbet mest med REST-serveren: registrering, innlogging med tokens, passordbytte, og endring og sletting av egne anmeldelser. Jeg skrev også tester og mye av dokumentasjonen.
 
 BIThub er en app der studenter kan anmelde emner med en til fem stjerner og en kommentar. Den er laget av gruppe 2610
 i IT1901 ved NTNU, og består av en JavaFX-klient og en REST-server. Prosjektet er delt i fire moduler:
@@ -122,16 +126,6 @@ Serveren kjører på `http://localhost:8080` og lagrer dataene i `courses.json` 
 
 Vil du prøve appen med ferdige data og testbrukere, står fremgangsmåten i
 [docs/release3/release3.md](docs/release3/release3.md#eksempeldata).
-
-## Kjøre i Eclipse Che
-
-1. Åpne lenken «open in Eclipse Che» øverst i denne filen.
-2. Kjør «1. Bygg og test (mvn clean verify)».
-3. Kjør «2. Start REST-serveren», og vent til serveren har startet.
-4. Kjør «3. Start JavaFX-appen».
-5. Åpne endepunktet `01-desktop-ui` for å se appen i nettleseren.
-
-Kommandoene er definert i [`devfile.yaml`](devfile.yaml).
 
 ## Bygge og teste
 
